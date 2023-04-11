@@ -1,5 +1,5 @@
 # Studieteknik
-### Målpind: [se målpind](https://github.com/Loxtech/Studieteknik/wiki/M%C3%A5lpind)
+### Målpind: [Se målpinde](https://github.com/Loxtech/Studieteknik/wiki/M%C3%A5lpind)
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
