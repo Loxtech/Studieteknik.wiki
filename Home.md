@@ -3,4 +3,10 @@
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
-![image](https://user-images.githubusercontent.com/119638420/231083468-04f99ea3-4803-406b-a6dc-552899d90daf.png)
+* Italics and Bold
+* Headers
+* Links
+* Images
+* Blockquotes
+* Lists
+* Paragraphs
