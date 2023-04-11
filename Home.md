@@ -3,7 +3,7 @@
 
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
-* Italics and Bold
+* [Italics and Bold](https://github.com/Loxtech/Studieteknik/wiki/Italics-and-Bold)
 * Headers
 * Links
 * Images
