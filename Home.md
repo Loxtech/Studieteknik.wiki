@@ -11,4 +11,4 @@
 * [Lists](https://github.com/Loxtech/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/Loxtech/Studieteknik/wiki/Paragraphs)
 
-### [My board](https://github.com/users/Loxtech/projects/1/views/1)
+[My board](https://github.com/users/Loxtech/projects/1/views/1)
