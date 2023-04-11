@@ -4,7 +4,7 @@
 ### Mark Down: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italics and Bold](https://github.com/Loxtech/Studieteknik/wiki/Italics-and-Bold)
-* Headers
+* [Headers](https://github.com/Loxtech/Studieteknik/Header)
 * Links
 * Images
 * Blockquotes
