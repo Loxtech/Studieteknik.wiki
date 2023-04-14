@@ -12,3 +12,5 @@
 * [Paragraphs](https://github.com/Loxtech/Studieteknik/wiki/Paragraphs)
 
 [My board](https://github.com/users/Loxtech/projects/1/views/1)
+
+* [Use case](https://github.com/Loxtech/Studieteknik/wiki/Use-case)
