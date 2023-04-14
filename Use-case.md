@@ -9,3 +9,7 @@
 3. Aktør indtaster korrekt information til den bestemte søgning
 4. Aktør fremvises matchende oplysninger
 
+## Fejlhåndtering
+Hvis aktør indtaster ugyldig karakter ved menu: __Genindlæs menu__
+Hvis aktør indtaster ugyldig værdi ved søgning: __Udskriv fejlbesked og genindlæs menu__
+
