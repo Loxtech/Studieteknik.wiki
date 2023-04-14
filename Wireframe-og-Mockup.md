@@ -1,1 +1,4 @@
-![image](https://user-images.githubusercontent.com/119638420/231984990-6be3e4db-b8c9-4d79-9f43-76102b9723c8.png)
+## Wireframe
+![image](https://user-images.githubusercontent.com/119638420/231986430-ffe76874-b94d-4536-b755-043175669276.png)
+
+## Mockup
