@@ -13,15 +13,22 @@
 
 [My board](https://github.com/users/Loxtech/projects/1/views/1)
 
-Softwareudviklingsmodeller:
-
-* Beskriv her  
-  1. Da det kun er et indternt stykke software der 
+### Softwareudviklingsmodeller:
+  
+1. Da det kun er et indternt stykke software der 
 bruges af en enkelt udvikler er vandfaldsmodellen fin at bruge.
-  2. Da der er snakke om et stort projekt der forudser at have mange brugere   
+2. Da der er snakke om et stort projekt der forudser at have mange brugere   
 benyttes agile da det vil være til stor fordel af kunne omstille og lave ændringer hurtigt.
-  3. Det ville være smartest at andvende agile, da det ville gøre det nemmere at fejlhåndtere  
+3. Det ville være smartest at andvende agile, da det ville gøre det nemmere at fejlhåndtere  
 og lave ændringer på ting som brugerne oplever
+
+### User story for søgemaskinen for H1 forløb:
+1. Applikationene startes.
+2. Brugeren bliver fremvist menu med mulighederne 1, 2 og 3(Fag, Lærer og Elev) for søgning.
+3. Brugeren vælger mulighed 2 og fremvises nu en ny skærm  
+der viser de mulige lærer og beder brugeren vælge en bestemt lærer.
+4. Brugeren indskriver *Navn på lærer*.
+5. Alle oplysninger omkring læreren udskrives.
 
 * [Use case](https://github.com/Loxtech/Studieteknik/wiki/Use-case)
 * [Wireframe og Mockup](https://github.com/Loxtech/Studieteknik/wiki/Wireframe-og-Mockup)
