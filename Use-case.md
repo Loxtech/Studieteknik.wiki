@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/119638420/231985719-fe3cd6be-3202-451f-9c89-ad7542d917b0.png)
+![image](https://user-images.githubusercontent.com/119638420/231990469-1476c54e-10e1-4ac2-9825-a10b163540e4.png)
 
 ## Beskrivelse 
 1. Menu med muligheder for aktør fremvises
