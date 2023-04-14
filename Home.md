@@ -27,7 +27,7 @@ og lave ændringer på ting som brugerne oplever
 2. Brugeren bliver fremvist menu med mulighederne 1, 2 og 3(Fag, Lærer og Elev) for søgning.
 3. Brugeren vælger mulighed 2 og fremvises nu en ny skærm  
 der viser de mulige lærer og beder brugeren vælge en bestemt lærer.
-4. Brugeren indskriver *_Navn på lærer_*.
+4. Brugeren indskriver _*Navn på lærer*_.
 5. Alle oplysninger omkring læreren udskrives.
 
 * [Use case](https://github.com/Loxtech/Studieteknik/wiki/Use-case)
