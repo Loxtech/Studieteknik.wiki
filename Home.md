@@ -17,10 +17,11 @@ Softwareudviklingsmodeller:
 
 * Beskriv her  
   1. Da det kun er et indternt stykke software der 
-bruges af en enkelt udvikler er vandfaldsmodellen fin at bruge
+bruges af en enkelt udvikler er vandfaldsmodellen fin at bruge.
   2. Da der er snakke om et stort projekt der forudser at have mange brugere   
-benyttes agile da det vil være til stor fordel af kunne omstille og lave ændringer hurtigt
-  3.
+benyttes agile da det vil være til stor fordel af kunne omstille og lave ændringer hurtigt.
+  3. Det ville være smartest at andvende agile, da det ville gøre det nemmere at fejlhåndtere  
+og lave ændringer på ting som brugerne oplever
 
 * [Use case](https://github.com/Loxtech/Studieteknik/wiki/Use-case)
 * [Wireframe og Mockup](https://github.com/Loxtech/Studieteknik/wiki/Wireframe-og-Mockup)
