@@ -3,6 +3,7 @@
 
 
 ## Use Case Beskrivelse 
+### Beskrivelse
 1. Menu med muligheder for aktør fremvises
 2. Aktør vælger mellem 1, 2 og 3 (Søg efter- fag, lærer og elev)  
 2.1. Aktør bliver vist mulige fag for søgning  
@@ -11,7 +12,7 @@
 3. Aktør indtaster korrekt information til den bestemte søgning
 4. Aktør fremvises matchende oplysninger
 
-## Fejlhåndtering
+### Fejlhåndtering
 Hvis aktør indtaster ugyldig karakter ved menu: **_Genindlæs menu_**  
 Hvis aktør indtaster ugyldig værdi ved søgning: **_Udskriv fejlbesked og genindlæs menu_**
 
