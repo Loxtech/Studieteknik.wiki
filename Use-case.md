@@ -10,6 +10,6 @@
 4. Aktør fremvises matchende oplysninger
 
 ## Fejlhåndtering
-Hvis aktør indtaster ugyldig karakter ved menu: __**Genindlæs menu**__  
-Hvis aktør indtaster ugyldig værdi ved søgning: __**Udskriv fejlbesked og genindlæs menu**__
+Hvis aktør indtaster ugyldig karakter ved menu: **_Genindlæs menu_**  
+Hvis aktør indtaster ugyldig værdi ved søgning: **_Udskriv fejlbesked og genindlæs menu_**
 
