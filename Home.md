@@ -13,5 +13,13 @@
 
 [My board](https://github.com/users/Loxtech/projects/1/views/1)
 
+Softwareudviklingsmodeller:
+
+* Beskriv her  
+  1. Da det kun er et indternt stykke software der 
+bruges af en enkelt udvikler er vandfaldsmodellen fin at bruge
+  2.
+  3.
+
 * [Use case](https://github.com/Loxtech/Studieteknik/wiki/Use-case)
 * [Wireframe og Mockup](https://github.com/Loxtech/Studieteknik/wiki/Wireframe-og-Mockup)
