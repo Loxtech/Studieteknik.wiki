@@ -2,10 +2,10 @@
 
 ## Beskrivelse 
 1. Menu med muligheder for aktør fremvises
-2. Aktør vælger mellem 1, 2 og 3 (Søg efter- fag, lærer og elev)
-2.1. Aktør bliver vist mulige fag for søgning
-2.2. Aktør bliver vist mulige lærer for søgning
-2.3. Aktør bliver efterspurgt fuldt navn på elev
+2. Aktør vælger mellem 1, 2 og 3 (Søg efter- fag, lærer og elev)  
+2.1. Aktør bliver vist mulige fag for søgning  
+2.2. Aktør bliver vist mulige lærer for søgning  
+2.3. Aktør bliver efterspurgt fuldt navn på elev  
 3. Aktør indtaster korrekt information til den bestemte søgning
 4. Aktør fremvises matchende oplysninger
 
