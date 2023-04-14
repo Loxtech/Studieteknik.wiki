@@ -1,6 +1,8 @@
-![image](https://user-images.githubusercontent.com/119638420/231990469-1476c54e-10e1-4ac2-9825-a10b163540e4.png)
+## Use Case Model
+![image](https://user-images.githubusercontent.com/119638420/231990581-0a2b94fc-0049-4469-b2ce-d632d73ff888.png)
 
-## Beskrivelse 
+
+## Use Case Beskrivelse 
 1. Menu med muligheder for aktør fremvises
 2. Aktør vælger mellem 1, 2 og 3 (Søg efter- fag, lærer og elev)  
 2.1. Aktør bliver vist mulige fag for søgning  
