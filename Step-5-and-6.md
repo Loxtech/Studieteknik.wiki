@@ -1,11 +1,11 @@
-##Kap/Step 5: “Build your optimal study environment”
-###Location
+## Kap/Step 5: “Build your optimal study environment”
+### Location
 - Optimale steder at studere  
 - Vibe  
 - Hvad laver de andre mennesker omkring mig  
 - Reducere friktion  
 
-###Music/Noise
+### Music/Noise
 - Godt eller dårligt?
 - Eksperimenter med forskellige former for musik/lyde
   - Musik med lyrik
