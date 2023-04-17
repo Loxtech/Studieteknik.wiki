@@ -31,4 +31,5 @@ der viser de mulige lærer og beder brugeren vælge en bestemt lærer.
 5. Alle oplysninger omkring læreren udskrives.
 
 * [Use case](https://github.com/Loxtech/Studieteknik/wiki/Use-case)
-* [Wireframe og Mockup](https://github.com/Loxtech/Studieteknik/wiki/Wireframe-og-Mockup)
+* [Wireframe og Mockup](https://github.com/Loxtech/Studieteknik/wiki/Wireframe-og-Mockup)  
+* [Step 5 og 6](https://github.com/Loxtech/Studieteknik/wiki/Step-5-and-6)
