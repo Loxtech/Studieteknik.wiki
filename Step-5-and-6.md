@@ -47,3 +47,29 @@
 - #### Mobil
   - Brug “Do Not Disturb” eller efterlad mobilen hjemme/i andet lokale
 
+## Kap/Step 6: “Fight Entropy and Stay organized 
+### Organizing files
+- Dropbox laver en mappe på hver computer, du har installeret det på. Hold også styr på dine filer lige meget hvor du er
+- Filer i ens dropbox mappe er synkroniseret til skyen og forbliver opdateret på alle ens computere
+- Man kan downloade ens filer på sin profil inde på dropbox hjemmeside https://www.dropbox.com/da_DK/ 
+- Dropbox har 2 gb lagerplads gratis som du kan bruge men hvis du skal have mere plads så brug google drive som har 15 gb plads gratis.
+- Hold en god struktur ved hjælp af dropbox, hav specifikke mapper til ting du skal bruge
+### Control of ideas / Capture system
+- Hver gang du får en ide skal du skrive den ned 
+- Hjernen er god til at skabe ideer men ikke holde på dem
+- Installer en app eller skriv ned på noget papir når du får ideer
+- Det er nemmere at fokusere på en ting af gangen
+### Note writing
+- Brug Evernote til at skrive vigtige noter med
+- Evernote synkronisere alle dine noter til cloud så de er nemme at finde
+### Task manager
+- Gør det nemmere for dig selv, planlæg din uger i weekenderne når du har tid
+- Brug en _task manager_ af eget valg såsom en normal notesbog eller en app såsom _Todoist_
+- _Todoist_ bruger _labels_ som gør at man kan lave flere lister/dele dem op i forskellige grupper som fx. _Skole, arbejde, lektier, venner/sociale aktiviteter_ osv 
+- _Labels_ gør også at man kan inddele sine opgaver efter _low/high intensity_ så man ved hvad der tager prioritet 
+- Ved hjælp af _text recognition_ kan man hurtigt bruge todoist i det virkelige liv hvis man skriver _lav et nyt møde med kasper @low_ så bliver det sorteret til alle ens _low intensity_ tasks som giver bedre overblik.
+### Fight entropy
+- Hav et godt overblik over hvad der skal gøres / hvad der er gjort.
+- Organiser dine noter i tilfælde af hvis du har skrevet dem hurtigt ned.
+- Færdiggør, slet eller planlæg dine opgaver der er tilbage i dit ‘’task manager system’’.
+- Det handler om at holde godt overblik, så ting ikke bygger sig op og man mister motivation for at arbejde.
