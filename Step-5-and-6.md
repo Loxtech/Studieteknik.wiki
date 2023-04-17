@@ -31,3 +31,19 @@
 - #### Omgivelser (Lokation)
   - Alle trives anderledes i forskellige omgivelser 
   - Ikke alle bliver lige nemt distraheret
+
+### Limiting technological distractions
+- #### Internettet
+- #### Feeds/hjemmesider
+  - Bloker hjemmesider / Fjern(Skjul) bookmarks
+- #### Tilføjelser
+  - Eksempler på tilføjelser til at hjælpe med at blokere hjemmesider midlertidigt 
+- #### Administrator bruger
+  - Opret Admin bruger med langt/besværligt kodeord og bloker ting derigennem, men udfør arbejdet på normal bruger
+- #### Anden PC
+  - Hvis man har mere end 1 pc/laptop kan det være en ide at dedikere en af dem til kun at være arbejdscomputer, installer intet andet her
+- #### Arbejde andet sted end du spiller/er på sociale medier
+  - Hvis du har en laptop eller anden stationær, placer dig/den væk fra den computer du bruger til at spille på osv.
+- #### Mobil
+  - Brug “Do Not Disturb” eller efterlad mobilen hjemme/i andet lokale
+
